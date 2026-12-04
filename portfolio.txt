@@ -1,0 +1,7 @@
+STOCK PORTFOLIO REPORT
+----------------------
+AAPL - 30 shares - $5400
+TSLA - 45 shares - $11250
+MSFT - 10 shares - $4000
+----------------------
+Total Investment: $20650
